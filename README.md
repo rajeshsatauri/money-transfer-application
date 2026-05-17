@@ -16,3 +16,5 @@ Spring boot application to transfer money between accounts
 | Method | Endpoint | Description|
 |---|---|---|
 | POST | /api/accounts/transfer | Transfer money between accounts |
+
+[Click here to import the API Collection](https://github.com/rajeshsatauri/money-transfer-application/blob/main/Money%20Transfer%20Application.postman_collection.json)
