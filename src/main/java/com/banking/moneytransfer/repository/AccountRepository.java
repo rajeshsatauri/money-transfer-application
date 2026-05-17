@@ -15,7 +15,6 @@ public class AccountRepository {
     private final Map<Long, Account> accounts = new ConcurrentHashMap<>();
     private final AtomicLong idGenerator = new AtomicLong();
 
-
     public Account save (Account account){
         if (account.getId() == null){
             account.setId(idGenerator.incrementAndGet());
@@ -34,10 +33,5 @@ public class AccountRepository {
 
     public boolean deleteById(Long id){
         return accounts.remove(id) != null;
-    }
-
-    public void clear(){
-        accounts.clear();
-        idGenerator.set(0);
     }
 }
